@@ -1,0 +1,2 @@
+# Raman analyses with portable instrumentation (pRS) on the objects and with microscope (μRS) on the samples
+Raman spectroscopy is a powerful analytical technique in archaeometry, and especially in pigments characterization.
