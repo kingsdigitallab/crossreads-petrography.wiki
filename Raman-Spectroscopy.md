@@ -10,6 +10,7 @@ The backscattered Raman radiation is dispersed by a holographic grating on a Pel
 
 In the laboratory, a Jasco NRS3100 Micro-Raman spectrometer was used. The instrument is equipped with 50× LWD (long working distance) and 100× objectives, two lasers (532nm and 785nm), a Notch filter and a Peltier-cooled (−50 ◦C) 1024 × 128 CCD detector. A spectral resolution of 1 1/cm is reached (1800 gr/mm grating), while the minimum lateral and depth resolutions can be as low as 1 µm by means of a confocal slit. Calibration was checked with the 520.7 1/cm Raman band of silicon before each experimental session. The parameters of acquisition were adjusted for each sample taking into account its colour and the arising fluorescence. Power was kept below 10mW, time between 10 and 60s with accumulations between 3 and 100.
 
+## Spectra processing
 All the spectra were elaborated in LabSpec (baseline subtraction, band deconvolution, smoothing, etc) and compared to reference databases, such as RRUFF [Lafuente et al 2015] and published collections [Bell et al 1997, Caggiani et al 2016, Marucci et al 2018].
 
 ## References
