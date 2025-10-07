@@ -6,11 +6,31 @@ In parallel to this, new approaches are being tested for using calibrated digita
 
 ## Image acquisition
 Two digital microscopes were available during Crossreads:
-* AM7915MZTL, 10× to 140×, illumination with 8 white LEDs, with polarizer
-* AM4115T-JV, 20× to 220×, illumination with 940nm or 400nm LEDs.
+* DinoLite AM7915MZTL, 10× to 140×, illumination with 8 white LEDs, with polarizer
+* DinoLite AM4115T-JV, 20× to 220×, illumination with 940nm or 400nm LEDs.
 
 The first one was used in situ with magnification of ca. 35× and 70× (with a field of view of ca. 11mm and 5mm width, respectively), and in the lab up to 100× (ca. 4mm width). The use of the polarizer proved particularly helpful in the visualization of grain boundaries and microscopic features on polishable stones.
 The UV-IR one was used in situ with comparable settings. It allowed highlighting of rock features and to provide additional information on the red pigments present by considering their reflectance response to different radiation [Cosentino 2014].
+
+Although the DinoLite microscope software allows one to insert a scale after calibration, preliminary tests proved inconsistent, and the calibration time-consuming while being on site. Images were acquired at set magnifications as defined by positioning the microscope at a fixed distance from the surface using the provided caps and tubes, and photographing the scalebar as a reference.
+
+## Image processing
+One of the most relevant issues when comparing images with published ones is the scale. The "Image Resizer" utility of Microsoft Power Toys was used to modify the width of the image so that its real size corresponds to the field of view. 
+The obtained real-sized images are then easier to process in terms of measuring the grain size, and they speed up internal comparisons among the digital microscopy images and with those obtained on thin sections. Moreover, the width information is maintained as well in the filename.
+
+## Image naming
+Selected images have been renamed to include the width information, ISic number, acquisition settings and a sequential number. 
+* Prefix: composed of 5 digits, as micrometers
+- 02500_ means that the image is 2.5mm wide (the resized image is actually 25cm wide to maintain resolution) 
+* Suffixes (2 letters):
+- PP = dinolite microscopy with parallel polarizer 
+- CP = dinolite microscopy with cross polarizer 
+- IR = dinolite microscopy (infrared)
+- UV = dinolite microscopy (ultraviolet)
+- PN = optical microscopy with parallel nicols
+- CN = optical microscopy with cross nicols
+
+03890_ISic00000X-PP-1, for example, is the filename of an image acquired on ISic00000X without the polarizer (parallel polarizer) which shows an area 3.89mm wide. The same area observed with the polarizer would be named 03890_ISic00000X-CP-1.
 
 ## References
 * Aggelakopoulou, Eleni, and Asterios Bakolas. "What were the colors of the Parthenon? Investigation of the entablature's cornice blocks." Journal of Archaeological Science 140 (2022): 105553. https://doi.org/10.1016/j.jas.2022.105553 
