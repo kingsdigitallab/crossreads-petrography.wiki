@@ -29,6 +29,7 @@ The mass fractions of selected elements provided by PyMCA were further treated i
 * oxides as weight percentages, corrected based on standards of known composition (through calibration curves)
 * elements as concentrations (ppm), corrected based on standards of known composition (through calibration curves)
 in the form of a unified table.
+
 For high Z elements that are not present in the standards, the following assumptions have been made, to at least estimate their presence in the samples:
 * Cu (Z=29) uses the same calibration curves of Ni (Z=28)
 * As (Z=33) uses the same calibration curves of Zn (Z=30)
