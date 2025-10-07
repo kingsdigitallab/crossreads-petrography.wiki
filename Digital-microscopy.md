@@ -17,18 +17,19 @@ Although the DinoLite microscope software allows one to insert a scale after cal
 ## Image processing
 One of the most relevant issues when comparing images with published ones is the scale. The "Image Resizer" utility of Microsoft Power Toys was used to modify the width of the image so that its real size corresponds to the field of view. 
 The obtained real-sized images are then easier to process in terms of measuring the grain size, and they speed up internal comparisons among the digital microscopy images and with those obtained on thin sections. Moreover, the width information is maintained as well in the filename.
+The grain size has been measured and reported in the appropriate column of the spreadsheet in mm. This value is used as input for the MGS tool in crossreads-petrography.
 
 ## Image naming
 Selected images have been renamed to include the width information, ISic number, acquisition settings and a sequential number. 
 * Prefix: composed of 5 digits, as micrometers
-- 02500_ means that the image is 2.5mm wide (the resized image is actually 25cm wide to maintain resolution) 
+> - 02500_ means that the image is 2.5mm wide (the resized image is actually 25cm wide to maintain resolution) 
 * Suffixes (2 letters):
-- PP = dinolite microscopy with parallel polarizer 
-- CP = dinolite microscopy with cross polarizer 
-- IR = dinolite microscopy (infrared)
-- UV = dinolite microscopy (ultraviolet)
-- PN = optical microscopy with parallel nicols
-- CN = optical microscopy with cross nicols
+> - PP = dinolite microscopy with parallel polarizer 
+> - CP = dinolite microscopy with cross polarizer 
+> - IR = dinolite microscopy (infrared)
+> - UV = dinolite microscopy (ultraviolet)
+> - PN = optical microscopy with parallel nicols
+> - CN = optical microscopy with cross nicols
 
 03890_ISic00000X-PP-1, for example, is the filename of an image acquired on ISic00000X without the polarizer (parallel polarizer) which shows an area 3.89mm wide. The same area observed with the polarizer would be named 03890_ISic00000X-CP-1.
 
