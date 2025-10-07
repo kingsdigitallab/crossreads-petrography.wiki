@@ -1,6 +1,7 @@
 # X-rays fluorescence analyses with portable instrumentation (pXRF) on the objects and on the samples
 XRF is a powerful analytical technique in archaeometry, as it provides qualitative and semi-quantitative elemental data in a fully non-destructive way. 
 Portable XRF instruments are widely available and are versatile [Liritzis & Zacharias 2010, Shackley 2012, Tykot 2016, Bezur et al 2020]: they can be used to identify pigments based on their key-elements [Fontana et al 2014, Galli and Bonizzoni 2014], to study glass composition and colouring technology [Adlington and Freestone 2017, Blair 2022], to assess ancient ceramics [Forster et al 2011, Hunt and Speakman 2015, Tanasi et al 2017], to study metallic [Mattiello et al 2024] and stone artifacts [Grave et al 2012, Barbera et al 2013, Occhipinti et al 2021]. 
+Within the Crossreads project, pXRF has been widely applied to both the stone supports and the applied paint for the characterization of the pigments.
 
 Due to the nature of the interactions between X-rays and matter and to technical limitations, XRF carried out during this project yielded semi-quantitative data for elements Z>13 (no information on Mg or Al), which was obtained through dedicated standards.
 
@@ -28,6 +29,11 @@ The mass fractions of selected elements provided by PyMCA were further treated i
 * oxides as weight percentages, corrected based on standards of known composition (through calibration curves)
 * elements as concentrations (ppm), corrected based on standards of known composition (through calibration curves)
 in the form of a unified table.
+For high Z elements that are not present in the standards, the following assumptions have been made, to at least estimate their presence in the samples:
+* Cu (Z=29) uses the same calibration curves of Ni (Z=28)
+* As (Z=33) uses the same calibration curves of Zn (Z=30)
+* Au (Z=79) and Hg (Z=80) use the same calibration curves of Pb (Z=82).
+For high Z elements that are present in concentrations beyond those of the established calibration curves (higher than the upper threshold), the values have been calculated anyways, but a warning is displayed in the output. 
 Moreover, averages of analyses acquired on homogeneous areas for a single inscription, as defined in the logbook by their description, have been calculated.
 
 ## References
