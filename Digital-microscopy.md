@@ -35,6 +35,7 @@ Selected images have been renamed to include the width information, ISic number,
 
 ## References
 * Aggelakopoulou, Eleni, and Asterios Bakolas. "What were the colors of the Parthenon? Investigation of the entablature's cornice blocks." Journal of Archaeological Science 140 (2022): 105553. https://doi.org/10.1016/j.jas.2022.105553 
+Antonelli, Fabrizio, and Lorenzo Lazzarini. "An updated petrographic and isotopic reference database for white marbles used in antiquity." Rendiconti Lincei 26.4 (2015): 399-413. https://doi.org/10.1007/s12210-015-0423-4
 * Bourgeois, Brigitte. "Introduction. Étudier et conserver la polychromie antique. Vidéo-microscopie et archéologie de la surface." Technè. La science au service de l’histoire de l’art et de la préservation des biens culturels 40 (2014): 3-7. https://doi.org/10.4000/techne.2948
 * Brøns, Cecilie, et al. "The rarest blue: An exceptional find of lapis lazuli in the polychromy of a funerary portrait from ancient Palmyra." Archaeometry 62.3 (2020): 506-520. https://doi-org.ezproxy-prd.bodleian.ox.ac.uk/10.1111/arcm.12533
 * Cosentino, Antonino. "FORS spectral database of historical pigments in different binders." e-Conserv. J 2 (2014): 54-65. https://dx.doi.org/10.18236/econs2.201410
