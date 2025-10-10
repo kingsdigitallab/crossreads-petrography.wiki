@@ -17,8 +17,8 @@ All the analysed areas (coded by either letters or numbers: 1=a, 2=b, 3=c, etc) 
 
 ## Spectra naming
 All acquired spectra have been (re)named following this structure:
-ISic00000X-MK-a or ISic00000X-MK-1 for analyses with the low Z elements settings;
-ISic00000X-t-a or ISic00000X-t-1 for analyses with the high Z elements settings.
+MK-ISic00000X-a or MK-ISic00000X-1 for analyses with the low Z elements settings;
+t-ISic00000X-a or t-ISic00000X-1 for analyses with the high Z elements settings.
 
 ## Spectra processing
 ### PyMCA
