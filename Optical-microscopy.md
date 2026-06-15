@@ -2,13 +2,13 @@ Optical microscopy is a powerful tool in minero-petrographic studies. This analy
 In order to perform microscopy on a rock, a small fragment is attached to a glass slide and reduced to a thickness of ca. 0.030 mm (thinner than a paper sheet). at this thickness, even rocks are transparent to light. Such prepared sample, called a thin section, can be then observed in a transmitted-light microscope, which is also equipped with polarizers and a rotating table, so that the interaction between the light source and the minerals in the rocks allows for their identification. 
 The optical properties of rock-constituting minerals are known, and they can be identified based on isotropy, optical sign, interference colours, relief, refractive indices, etc . 
 Moreover, a thin section is the only way to observe the petrographic features of a rock at a microscopic scale, i.e. the relationships among mineral grains, texture and fabric, grain size and shape, grain border shapes, etc. as well as to identify microfossils in sedimentary rocks. 
-# Image acquisition
+##  Image acquisition
 The used microscope is a Leica DM LSP one equipped with a Leica DC200 digital camera, with 2.5× and 10× objectives, yielding images of ca. 3.4 and 0.9 mm width, respectively. 
 
-# Image processing
+## Image processing
 One of the most relevant issues when comparing images with published ones is the scale. The "Image Resizer" utility of Microsoft Power Toys was used to modify the width of the image so that its real size corresponds to the field of view. The obtained real-sized images are then easier to process in terms of measuring the grain size, and they speed up internal comparisons among the optical microscopy images and with those obtained with the digital microscope. Moreover, the width information is maintained as well in the filename. The grain size has been measured and reported in the appropriate column of the spreadsheet in mm. This value is used as input for the MGS tool in crossreads-petrography.
 
-# Image naming
+## Image naming
 Selected images have been renamed to include the width information, ISic number, acquisition settings and a sequential number.
 
 Prefix: composed of 5 digits, as micrometers
@@ -18,7 +18,7 @@ PN = optical microscopy with parallel nicols
 CN = optical microscopy with cross nicols
 03890_ISic00000X-PN-1, for example, is the filename of a thin section image acquired on ISic00000X without the polarizer (parallel Nicols) which shows an area 3.89mm wide. The same area observed with the polarizer would be named 03890_ISic00000X-CN-1.
 
-# References 
+## References 
 * Adams, Anthony E., William Scott MacKenzie, and Cyril Guilford. Atlas of sedimentary rocks under the microscope. Wiley, 1984.
 * Bard, Jean Pierre. Microtextures of igneous and metamorphic rocks. Vol. 1. Springer Science & Business Media, 1986.
 * Hofmann, Peter, et al. "Marble provenance designation with object based image analysis: State-of-the-art rock fabric characterization from petrographic micrographs." Austrian Journal of Earth Sciences 106.2 (2013): 40-49.
