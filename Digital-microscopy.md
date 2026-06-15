@@ -30,10 +30,8 @@ Selected images have been renamed to include the width information, ISic number,
 > - CP = dinolite microscopy with cross polarizer 
 > - IR = dinolite microscopy (infrared)
 > - UV = dinolite microscopy (ultraviolet)
-> - PN = optical microscopy with parallel nicols
-> - CN = optical microscopy with cross nicols
 
-03890_ISic00000X-PP-1, for example, is the filename of an image acquired on ISic00000X without the polarizer (parallel polarizer) which shows an area 3.89mm wide. The same area observed with the polarizer would be named 03890_ISic00000X-CP-1.
+03890_ISic00000X-PP-1, for example, is the filename of a digital microscopy image acquired on ISic00000X without the polarizer (parallel polarizer) which shows an area 3.89mm wide. The same area observed with the polarizer would be named 03890_ISic00000X-CP-1.
 
 ## References
 * Aggelakopoulou, Eleni, and Asterios Bakolas. "What were the colors of the Parthenon? Investigation of the entablature's cornice blocks." Journal of Archaeological Science 140 (2022): 105553. https://doi.org/10.1016/j.jas.2022.105553 
