@@ -7,7 +7,7 @@ XRD instruments are based on a goniometer and allow to record the diffraction pa
 Each sample was powdered in an agate mortar until impalpable, to ensure a statistical distribution of particles, and transferred on the glass sample holder for analysis. For very small samples, a glass sample holder was modified to accommodate minute powder quantities. These analyses are affected by higher noise and background, but the diffraction pattern is otherwise unaffected.
 The diffractometer used is a Rigaku Miniflex instruemnt equipped with a Ni filter and Cu-Kα radiation (40 kV, 15 mA). Diffraction patterns were collected in the 5°−65° 2θ range, with a step size of 0.02° and a scanning rate of 5.0°/min. 
 
-## Diffractogram processing
+## Diffractograms processing
 ### Profex
 Profex 5.0 software was used for qualitative and quantitative phase analyses using the built-in databases BGMN/Minerals [Doebelin and Kleeberg 2015]. 
 
