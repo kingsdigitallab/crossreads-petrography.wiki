@@ -17,5 +17,4 @@ The obtained table provides percentages of Calcite, Magnesian calcite, Dolomite,
 
 ## References
 * Marcos, Celia. "Methods and Applications of X-ray Diffraction in Crystallography and Mineralogy." Crystallography: Introduction to the Study of Minerals. Cham: Springer Nature Switzerland, 2022. 383-436. https://doi.org/10.1007/978-3-030-96783-3_17 
-580. 
 * Doebelin, Nicola, and Reinhard Kleeberg. "Profex: a graphical user interface for the Rietveld refinement program BGMN." Applied Crystallography 48.5 (2015): 1573-1580. https://doi.org/10.1107/S1600576715014685
